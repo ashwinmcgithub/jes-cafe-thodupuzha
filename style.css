@@ -94,12 +94,16 @@ img {
   display: grid;
   place-items: center;
   border-radius: 0.7rem;
-  background: linear-gradient(132deg, var(--accent-clay), var(--accent-gold));
-  color: #160b06;
-  font-family: "Fraunces", serif;
-  font-weight: 700;
-  font-size: 0.76rem;
-  letter-spacing: 0.05em;
+  background: linear-gradient(132deg, rgba(161, 111, 67, 0.22), rgba(213, 173, 104, 0.22));
+  border: 1px solid rgba(241, 214, 153, 0.38);
+  overflow: hidden;
+}
+
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .brand-text {
@@ -724,12 +728,16 @@ h3 {
   border-radius: 0.62rem;
   display: grid;
   place-items: center;
-  background: linear-gradient(130deg, var(--accent-clay), var(--accent-gold));
-  color: #1a0d07;
-  font-family: "Fraunces", serif;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  background: linear-gradient(130deg, rgba(161, 111, 67, 0.2), rgba(213, 173, 104, 0.2));
+  border: 1px solid rgba(241, 214, 153, 0.35);
+  overflow: hidden;
+}
+
+.footer-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .footer-title {
@@ -928,7 +936,25 @@ h3 {
   }
 
   .menu-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .menu-image {
+    height: 130px;
+  }
+
+  .menu-copy {
+    padding: 0.72rem 0.72rem 0.8rem;
+  }
+
+  .menu-copy h3 {
+    font-size: 0.98rem;
+  }
+
+  .menu-copy p {
+    font-size: 0.82rem;
+    line-height: 1.45;
   }
 
   .gallery-grid {
